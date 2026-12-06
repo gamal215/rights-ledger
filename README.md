@@ -25,7 +25,7 @@ The ledger was stamped with a digitally signed FreeTSA token (RFC 3161) and an O
 | نسخة السجل — ledger copy | SHA-256 | FreeTSA |
 |---|---|---|
 | 6 Dec 2026 (before the worksheet sets) | `55041e5c0e090a43472c903ff82f4099ceeb10198e7d510447100322db41223e` | 6 Dec 2026 14:36:21 GMT |
-| 6 Dec 2026 — the copy in this repository | `98b95e37244973118250f6e6f5a853280e3fff31d778f85f52452596c011e085` | 6 Dec 2026 14:45:42 GMT |
+| 6 Dec 2026 — the copy in this repository | `08714e617a479f88ddfd6946469a2bfd5f32e144f07a92b7336bfd380611b430` | 6 Dec 2026 14:54:59 GMT |
 
 الختم يثبت أن بصمة السجل كانت موجودة في ذلك الوقت؛ أي تعديل لاحق على السجل يجعل التحقق منه يفشل.
 The token proves the ledger fingerprint existed at that moment; any later edit to that copy makes verification fail.
@@ -37,6 +37,7 @@ The token proves the ledger fingerprint existed at that moment; any later edit t
 - كتابان على Zenodo: رواية «ختم الغسق» وحكاياتها الجانبية، ببصمة كل ملف — two books on Zenodo, with a hash for every file
 - قصص وفصول على Wattpad — stories and chapters on Wattpad
 - مجموعات أوراق معلّم للصف الثالث والسادس، الترم الأول — teacher worksheet sets for grades 3 and 6, term 1
+- مقالات منشورة عن الأعمال، بتواريخها وروابطها — published articles about the works, with dates and links
 
 ## الباحث — The author
 
