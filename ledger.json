@@ -4,7 +4,7 @@
   "owner_en": "Gamal Ayman",
   "orcid": "0009-0009-6853-7174",
   "copyright_notice": "© جمال أيمن",
-  "generated_at": "2026-12-06T16:39:38+02:00",
+  "generated_at": "2026-12-06T16:54:44+02:00",
   "note_ar": "سجل حقوق: بصمة كل ملف، ونص السكربت، والتاريخ. البصمة SHA-256 لأي تغيير في الملف تغيّرها.",
   "note_en": "Rights ledger: file hash, script hash and date for every work. Any change to a file changes its SHA-256.",
   "items": [
@@ -548,6 +548,25 @@
       "status": "unpublished-for-sale",
       "note_en": "Same title as worksheet-sample-term1 but a different file (6 pages, 183,611 bytes vs 312,087). Both hashes are recorded because the two files differ.",
       "note_ar": "بنفس اسم العينة الأولى لكن ملف مختلف (٦ صفحات، ١٨٣٬٦١١ بايت بدل ٣١٢٬٠٨٧). السجل يحفظ البصمتين لأن الملفين مختلفان."
+    },
+    {
+      "id": "devto-bainana-2026-12-06",
+      "kind": "publication",
+      "title_ar": "بيننا: مكالمات ورسايل من غير نت — مقال على DEV Community",
+      "title_en": "Bainana: calls and messages without the internet - article on DEV Community",
+      "platform": "DEV Community (dev.to)",
+      "account": "gamal215",
+      "published_url": "https://dev.to/gamal215/bainana-calls-and-messages-without-the-internet-gf4",
+      "published_date": "2026-12-06",
+      "file_path": "/downloads/bainana/devto-post-en.md",
+      "sha256": "198a7092d8cffeaec7074b6fc7b6abb6db453c665943f8f3920be5cc1b508172",
+      "bytes": 2764,
+      "created_at": null,
+      "recorded_at": "2026-12-06T16:54:44+02:00",
+      "copyright": "© جمال أيمن",
+      "status": "published",
+      "note_en": "English post about the Bainana app, published from the owner's own account. The article text as submitted is the file hashed here.",
+      "note_ar": "مقال إنجليزي عن تطبيق «بيننا»، منشور من حساب صاحب العمل. نص المقال كما نُشر هو الملف المُبصّم هنا."
     }
   ]
 }
