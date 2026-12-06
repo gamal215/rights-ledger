@@ -92,3 +92,12 @@ Every file is kept in `artifacts/` under its own hash. The three full sets are t
 في `timestamps/`. اسم كل ختم يحمل وقت UTC الذي أُخذ فيه، ويغطي بصمة `ledger.json` في تلك اللحظة.
 
 Each token is named with the UTC moment it was taken and covers the ledger.json hash as of that moment.
+
+## ٧. المنشورات العامة — Public publications
+
+| العمل | Work | المنصة | التاريخ | الرابط |
+|---|---|---|---|---|
+| بيننا: مكالمات ورسايل من غير نت | Bainana: calls and messages without the internet | DEV Community | 2026-12-06 | https://dev.to/gamal215/bainana-calls-and-messages-without-the-internet-gf4 |
+
+بصمة نص المقال كما نُشر: `198a7092d8cffeaec7074b6fc7b6abb6db453c665943f8f3920be5cc1b508172`
+The hash of the article text as published: `198a7092d8cffeaec7074b6fc7b6abb6db453c665943f8f3920be5cc1b508172`
