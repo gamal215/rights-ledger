@@ -1,47 +1,56 @@
 # سجل الحقوق — Rights ledger
 
-سجل علني يثبت ملكية جمال أيمن لأعماله: بصمة SHA-256 لكل ملف، وختم زمني من طرف ثالث مستقل.
+سجل عام لأعمال **جمال أيمن**. لكل عمل بصمة رقمية (SHA-256) وختم زمني من جهة مستقلة، وبعضها مربوط بكتلة بيتكوين. الغرض أن يستطيع أي شخص التأكد بنفسه، دون أن يثق بنا في أي خطوة.
+A public record of works by **Gamal Ayman**. Each work carries a digital fingerprint (SHA-256) and a time stamp from an independent authority, some anchored to a Bitcoin block. The point is that anyone can check for themselves, without trusting us at any step.
 
-A public record of authorship for the works of Gamal Ayman: a SHA-256 fingerprint for each file, and a timestamp from an independent third party.
+## ما الذي يثبته هذا المستودع — What this repository proves
 
-## الملفات — Files in this repository
+**١. البصمة تثبت أن الملف بعينه كان موجوداً ولم يتغير.**
+SHA-256 بصمة تُحسب من محتوى الملف. أي تغيير، ولو حرف واحد، يعطي بصمة مختلفة تماماً. فإذا أعطاك المؤلف ملفاً وأعطتك بصمته بصمةً مطابقة لسطر في هذا السجل، فالملف الذي بين يديك هو نفسه الذي كان موجوداً في ذلك التاريخ.
+**1. The fingerprint proves that this exact file existed and was unchanged.** SHA-256 is computed from the file's content; any change, even one character, produces a completely different hash. If the author gives you a file whose hash matches a line in this ledger, the file in your hands is the one that existed at that date.
 
-| ملف | ما هو |
+**٢. الختم الزمني يثبت أن البصمة كانت موجودة في وقت معيّن.**
+الختم يوقّعه مزوّد توقيت مستقل (DigiCert، وسابقاً FreeTSA) وفق معيار RFC 3161. لا نستطيع نحن ولا المؤلف تغيير التاريخ بعد التوقيع.
+**2. The time stamp proves that the hash existed at a specific moment.** It is signed by an independent time-stamping authority (DigiCert, earlier FreeTSA) under RFC 3161. Neither we nor the author can change the date after signing.
+
+**٣. البيتكوين يجعل التحقق مستقلاً عن أي جهة.**
+ملفات `‎.json.ots` تسجّل البصمة في كتل بيتكوين. من يتحقق منها لا يحتاج أن يثق بـ DigiCert ولا بنا.
+**3. Bitcoin makes the check independent of any authority.** The `.json.ots` files record the hash in Bitcoin blocks. Verifying them requires trusting neither DigiCert nor us.
+
+## ما الذي لا يثبته — What it does not prove
+
+- **لا يثبت أن العمل جيد أو أصلي.** يثبت الوجود والتاريخ، لا القيمة ولا الابتكار.
+  It does not prove the work is good or original. It proves existence and date, not value or inventiveness.
+- **لا يثبت من كتبه.** السجل يقول إن جمال أيمن هو المؤلف؛ البصمة تثبت وجود الملف، لا هوية من أنشأه.
+  It does not prove who wrote it. The ledger states Gamal Ayman as author; the hash proves the file existed, not who made it.
+- **لا يثبت أن الفكرة محمية.** لا قانون في العالم يحمي فكرة مجردة، بل يحمي التعبير عنها.
+  It does not protect an idea. No law protects an abstract idea; it protects the expression of it.
+- **لا يقوم مقام التسجيل الرسمي.** التسجيل لدى الجهاز المصري للملكية الفكرية يمنح شهادة من الدولة؛ هذا المستودع دليل رقمي، لا شهادة.
+  It is not formal registration. Registration with Egypt's Intellectual Property Authority issues a state certificate; this repository is digital evidence, not a certificate.
+
+## الأعمال المختومة — Sealed works
+
+بعض المدخلات مختومة: بصمة وحجم وتاريخ فقط، بلا عنوان ولا وصف ولا مقتطف. السبب أن صاحب العمل لم ينشره بعد، ولا نريد أن يكشف السجل العام ما لم يقرر هو كشفه. الدليل يبقى كاملاً: يوم ينشر الملف، من يجد بصمته مطابقة يعرف أنه كان موجوداً في التاريخ المسجّل.
+Some entries are sealed: hash, size and date only, with no title, description or excerpt. The owner has not published those works yet, and a public record should not reveal what he has chosen not to reveal. The proof is unaffected: when he does publish the file, anyone can match its hash and see that it existed at the recorded date.
+
+## كيف تتحقق — How to verify
+
+الخطوات كاملة بأوامر جاهزة في [VERIFY.md](VERIFY.md)، وتعمل من نسخة جديدة من هذا المستودع بأدوات موجودة في كل جهاز: `sha256sum` و`openssl`.
+The full steps, with ready commands, are in [VERIFY.md](VERIFY.md). They work from a fresh clone of this repository with tools every machine has: `sha256sum` and `openssl`.
+
+## ما في المستودع — What is in here
+
+| الملف | ما هو |
 |---|---|
-| `ledger.json` | السجل الكامل، يقرأه البرنامج — the full record, machine-readable |
-| `ledger.csv` | نفس السجل لبرنامج الجداول — the same record for a spreadsheet |
-| `ledger.md` | نسخة مقروءة بعمودين عربي وإنجليزي — a readable bilingual version |
-| `README.md` | هذه الصفحة — this page |
+| `ledger-public.json` | السجل للقراءة الآلية — the ledger, machine-readable |
+| `ledger-public.md` | نفس السجل في جدول مقروء — the same record as readable tables |
+| `timestamps/` | صور السجل وأختامها: RFC 3161 و OpenTimestamps — ledger snapshots and their tokens |
+| `VERIFY.md` | خطوات التحقق — the verification steps |
 
-الملفات نفسها محفوظة عند صاحب العمل، وبصمة كل ملف هي SHA-256 المذكورة بجانبه في السجل.
-The files themselves stay with the owner; each file's fingerprint is the SHA-256 recorded next to it in the ledger.
+## الحقوق — Rights
 
-## الأختام — The timestamps
+كل عمل هنا مملوك لصاحبه: **© جمال أيمن**. وجود البصمة في هذا المستودع لا يمنح أحداً حق استخدام العمل. يمكنك قراءة هذا السجل والتحقق منه ونشره كما هو.
+Every work listed here belongs to its author: **© Gamal Ayman**. A fingerprint in this repository grants no right to use the work. You may read, verify and redistribute this record itself.
 
-خُتم السجل بختم FreeTSA (RFC 3161) الموقّع رقمياً، وبنقش OpenTimestamps الذي يُسجَّل في كتلة بيتكوين. الأختام محفوظة عند صاحب العمل، وهذه بصمة كل نسخة مختومة والوقت الذي خُتمت فيه:
-
-The ledger was stamped with a digitally signed FreeTSA token (RFC 3161) and an OpenTimestamps proof anchored in a Bitcoin block. The tokens are held by the owner; this is the fingerprint of each stamped copy and the moment it was stamped:
-
-| نسخة السجل — ledger copy | SHA-256 | FreeTSA |
-|---|---|---|
-| 6 Dec 2026 (before the worksheet sets) | `55041e5c0e090a43472c903ff82f4099ceeb10198e7d510447100322db41223e` | 6 Dec 2026 14:36:21 GMT |
-| 6 Dec 2026 — the copy in this repository | `08714e617a479f88ddfd6946469a2bfd5f32e144f07a92b7336bfd380611b430` | 6 Dec 2026 14:54:59 GMT |
-
-الختم يثبت أن بصمة السجل كانت موجودة في ذلك الوقت؛ أي تعديل لاحق على السجل يجعل التحقق منه يفشل.
-The token proves the ledger fingerprint existed at that moment; any later edit to that copy makes verification fail.
-
-## ما في السجل — What the ledger covers
-
-- سلسلة أفلام قصيرة عن تاريخ وأسطورة مصرية، ٩ حلقات (قيد الإنتاج) — a 9-episode short-film series on Egyptian history and myth, in production
-- ثلاث أوراق منشورة على Zenodo، برقم DOI دائم — three papers published on Zenodo with permanent DOIs
-- كتابان على Zenodo: رواية «ختم الغسق» وحكاياتها الجانبية، ببصمة كل ملف — two books on Zenodo, with a hash for every file
-- قصص وفصول على Wattpad — stories and chapters on Wattpad
-- مجموعات أوراق معلّم للصف الثالث والسادس، الترم الأول — teacher worksheet sets for grades 3 and 6, term 1
-- مقالات منشورة عن الأعمال، بتواريخها وروابطها — published articles about the works, with dates and links
-
-## الباحث — The author
-
-جمال أيمن — Gamal Ayman
-ORCID: https://orcid.org/0009-0009-6853-7174
-
-© جمال أيمن
+لا يحتوي هذا المستودع أي بيانات شخصية: لا رقم قومي، ولا عنوان، ولا هاتف، ولا بريد.
+This repository contains no personal data: no national ID, no address, no phone number, no email.
