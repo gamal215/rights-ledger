@@ -1,0 +1,13 @@
+# صور السجل وأختامها — Snapshots and their tokens
+
+| صورة السجل | SHA-256 | الختم | الجهة والنتيجة والوقت |
+|---|---|---|---|
+| `ledger-20261206T143621Z.json` | `55041e5c0e090a43472c903ff82f4099ceeb10198e7d510447100322db41223e` | `ledger-20261206T143621Z.tsr` | FreeTSA — OK — Time stamp: Dec  6 14:36:21 2026 GMT |
+| `ledger-20261206T143946Z.json` | `b90030138c8ff5950d7f3e43026299218880fa59ad5f0fb57b156515c5709184` | `ledger-20261206T143946Z.tsr` | FreeTSA — OK — Time stamp: Dec  6 14:39:46 2026 GMT |
+| `ledger-20261206T144542Z.json` | `98b95e37244973118250f6e6f5a853280e3fff31d778f85f52452596c011e085` | `ledger-20261206T144542Z.tsr` | FreeTSA — OK — Time stamp: Dec  6 14:45:42 2026 GMT |
+| `ledger-20261206T145459Z.json` | `08714e617a479f88ddfd6946469a2bfd5f32e144f07a92b7336bfd380611b430` | `ledger-20261206T145459Z.tsr` | FreeTSA — OK — Time stamp: Dec  6 14:54:59 2026 GMT |
+| `ledger-20261207T171935Z.json` | `6ccacb4e5e0d195e1c1972f750dc0a12f596ceac974a1108af9ea5a8ef0feeb1` | `ledger-20261207T171935Z.digicert.tsr` | DigiCert — OK — Time stamp: Dec  7 17:20:42 2026 GMT |
+| `ledger-20261207T172618Z.json` | `6c81bb7bec5dad1e97875564b73a48e5d970727d24f2d288fd7f77b3c8ccbb10` | `ledger-20261207T172618Z.digicert.tsr` | DigiCert — OK — Time stamp: Dec  7 17:26:19 2026 GMT |
+| `ledger-20261207T172848Z.json` | `e3302873a4cbfe3fda376583bd9c41348a1552df5158c7b0524a032a09464bba` | `ledger-20261207T172848Z.digicert.tsr` | DigiCert — OK — Time stamp: Dec  7 17:28:48 2026 GMT |
+| `ledger-20261207T172913Z.json` | `8cec05776400248cf64b9c0e294e9cef4aeced0dde17904c98d2ad66c540001c` | `ledger-20261207T172913Z.digicert.tsr` | DigiCert — OK — Time stamp: Dec  7 17:29:13 2026 GMT |
+| `ledger-20261207T172932Z.json` | `a30e58f2a3d46bd58ddb834678edf365454b682b2a41b42aeb0b8f040cabfcb2` | `ledger-20261207T172932Z.digicert.tsr` | DigiCert — OK — Time stamp: Dec  7 17:29:32 2026 GMT |
