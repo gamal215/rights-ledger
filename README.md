@@ -54,3 +54,7 @@ Every work listed here belongs to its author: **© Gamal Ayman**. A fingerprint 
 
 لا يحتوي هذا المستودع أي بيانات شخصية: لا رقم قومي، ولا عنوان، ولا هاتف، ولا بريد.
 This repository contains no personal data: no national ID, no address, no phone number, no email.
+
+---
+
+**أين النسخ الأخرى — Where the other copies are:** [WHERE-TO-FIND.md](WHERE-TO-FIND.md)
