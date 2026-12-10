@@ -2,9 +2,9 @@
 
 **جمال أيمن — Gamal Ayman** · ORCID 0009-0009-6853-7174
 
-**آخر تحديث / Updated:** 2026-12-10T09:00:16+02:00
+**آخر تحديث / Updated:** 2026-12-10T12:29:23+02:00
 
-**21** عمل منشور · **29** عمل مختوم — 21 published · 29 sealed
+**23** عمل منشور · **29** عمل مختوم — 23 published · 29 sealed
 
 ## الأعمال المنشورة — Published works
 
@@ -31,6 +31,8 @@
 | سنة الحبر — الفصل الخامس: الرجل الواقف في «كان» | Sanat al-Hibr - chapter 5: The Man Standing in Was | `f994961861819d8af0e0de5668a6ab607aabd211855720ab0f47a9f52cc318a3` | 5606 | 2026-12-10 | https://www.wattpad.com/1677573367 |
 | سنة الحبر — الفصل السادس: الخط اللي نزل | Sanat al-Hibr - chapter 6: The Line That Came Down | `e62859ccfa4916210fcd01c7d40f74ee7909f8c630c7636ae9cce203bd8c40d4` | 5033 | 2026-12-10 | https://www.wattpad.com/1677621272 |
 | سنة الحبر — الفصل السابع: حجر البير | Sanat al-Hibr - chapter 7: The Stone of the Well | `64ec909a7c9a8a46ba4f83042bd840b1d84da8f5524b46b6a505507d4e01a9cd` | 6007 | 2026-12-10 | https://www.wattpad.com/1677621428 |
+| سنة الحبر — بين الفصلين: صوت أول (٢) | Sanat al-Hibr - interlude: A First Voice (2) | `755791e67136ae3051be312be465cb5ae0254a4fadd1abfd72bf76780d235865` | 1104 | 2026-12-10 | https://www.wattpad.com/1677645940 |
+| سنة الحبر — الفصل الثامن: اللي محدش يقدر يناديه | Sanat al-Hibr - chapter 8: The One No One Can Call | `7e065b33681c7fbc407e6ac3caf8864d2070a021c368a156a62a17fec84f3ddd` | 5460 | 2026-12-10 | https://www.wattpad.com/1677646057 |
 
 ## الأعمال المختومة — Sealed works
 
