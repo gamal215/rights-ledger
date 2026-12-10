@@ -12,10 +12,11 @@
 | `ledger-20261207T172913Z.json` | `8cec05776400248cf64b9c0e294e9cef4aeced0dde17904c98d2ad66c540001c` | `ledger-20261207T172913Z.digicert.tsr` | DigiCert — OK — Time stamp: Dec  7 17:29:13 2026 GMT |
 | `ledger-20261207T172932Z.json` | `a30e58f2a3d46bd58ddb834678edf365454b682b2a41b42aeb0b8f040cabfcb2` | `ledger-20261207T172932Z.digicert.tsr` | DigiCert — OK — Time stamp: Dec  7 17:29:32 2026 GMT |
 | `ledger-20261210T070016Z.json` | `66f83541adb5b7d6c4308a64274f3fed01cb5ab1028e93dd4e0bad0924c44804` | `ledger-20261210T070016Z.digicert.tsr.b64` | DigiCert — OK — Time stamp: Dec 10 07:00:21 2026 GMT |
+| `ledger-20261210T102937Z.json` | `b5540ad0023e756678a09039374057865c2cde649bdab0f127408576b1eaf573` | `ledger-20261210T102937Z.digicert.tsr.b64` | DigiCert — OK — Time stamp: Dec 10 10:29:37 2026 GMT |
 ملف `.b64` هو الختم نفسه بترميز base64، لأن رفع الملفات الثنائية لم ينجح من جلسة المتصفح. فكّه قبل التحقق:
 The `.b64` file is the same token in base64, because the browser session could not upload binary files. Decode it before verifying:
 
 ```
-base64 -d timestamps/ledger-20261210T070016Z.digicert.tsr.b64 > ledger-20261210T070016Z.digicert.tsr
-openssl ts -verify -in ledger-20261210T070016Z.digicert.tsr -data timestamps/ledger-20261210T070016Z.json -CAfile /etc/ssl/certs/ca-certificates.crt
+base64 -d timestamps/ledger-20261210T102937Z.digicert.tsr.b64 > ledger-20261210T102937Z.digicert.tsr
+openssl ts -verify -in ledger-20261210T102937Z.digicert.tsr -data timestamps/ledger-20261210T102937Z.json -CAfile /etc/ssl/certs/ca-certificates.crt
 ```
