@@ -3,10 +3,10 @@
  "owner_en": "Gamal Ayman",
  "orcid": "0009-0009-6853-7174",
  "copyright_notice": "© جمال أيمن",
- "generated_at": "2026-12-10T12:29:23+02:00",
- "ledger_generated_at": "2026-12-10T12:29:23+02:00",
+ "generated_at": "2026-12-10T12:34:01+02:00",
+ "ledger_generated_at": "2026-12-10T12:34:01+02:00",
  "counts": {
-  "published": 23,
+  "published": 24,
   "sealed": 29,
   "by_identifier": 13
  },
@@ -262,6 +262,17 @@
    "bytes": 5460,
    "published_url": "https://www.wattpad.com/1677646057",
    "recorded_at": "2026-12-10T12:29:23+02:00"
+  },
+  {
+   "id": "chapter-hibr-09",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل التاسع: البلد اللي كلهم «هو»",
+   "title_en": "Sanat al-Hibr - chapter 9: The Country Where Everyone Is 'He'",
+   "sha256": "abeafd71c874e1eeee143fe6b1617345717f3053933e8b71353c93fb6705e2dc",
+   "bytes": 8263,
+   "published_url": "https://www.wattpad.com/1677646647",
+   "recorded_at": "2026-12-10T12:34:01+02:00"
   }
  ],
  "sealed": [
