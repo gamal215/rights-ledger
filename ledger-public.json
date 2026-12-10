@@ -3,10 +3,10 @@
  "owner_en": "Gamal Ayman",
  "orcid": "0009-0009-6853-7174",
  "copyright_notice": "© جمال أيمن",
- "generated_at": "2026-12-07T19:35:03+02:00",
- "ledger_generated_at": "2026-12-07T19:19:35+02:00",
+ "generated_at": "2026-12-10T09:00:16+02:00",
+ "ledger_generated_at": "2026-12-10T09:00:16+02:00",
  "counts": {
-  "published": 13,
+  "published": 21,
   "sealed": 29,
   "by_identifier": 13
  },
@@ -152,6 +152,94 @@
    "bytes": 33127,
    "recorded_at": "2026-12-07T19:29:32+02:00",
    "published_url": "https://gamal215.github.io/ink-range/"
+  },
+  {
+   "id": "chapter-hibr-01",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الأول: الخطّ",
+   "title_en": "Sanat al-Hibr (The Year of Ink) - chapter 1: The Line",
+   "sha256": "9b2504adc22a87db2b753cd082b8302f14251a101924c6ffea3aaca7f7f36191",
+   "bytes": 6807,
+   "published_url": "https://www.wattpad.com/1677288508",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-02",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الثاني: العصاية",
+   "title_en": "Sanat al-Hibr - chapter 2: The Stick",
+   "sha256": "b2bd523915563cc0c89104115ab3292b901c5d2985a332e7eee56fbb0cf4d599",
+   "bytes": 5770,
+   "published_url": "https://www.wattpad.com/1677288737",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-03",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الثالث: الكلمة اللي طلعت بدري",
+   "title_en": "Sanat al-Hibr - chapter 3: The Word That Left Early",
+   "sha256": "f7e3dc5f7346ff182bbd6ad3ffc261380ed46f650507450db0bde5d77926036f",
+   "bytes": 5363,
+   "published_url": "https://www.wattpad.com/1677288864",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-i1",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — بين الفصلين: صوت أول",
+   "title_en": "Sanat al-Hibr - interlude: A First Voice",
+   "sha256": "d9a790c32902190e1e2da317612e602354a9007c5a06479f86e4676beb491a6e",
+   "bytes": 1043,
+   "published_url": "https://www.wattpad.com/1677289251",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-04",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الرابع: مين كسر؟",
+   "title_en": "Sanat al-Hibr - chapter 4: Who Broke It?",
+   "sha256": "790daae807821cf8c30ae2908e6b69fdcd6f2fb6415a00832a818c0a02c07b4b",
+   "bytes": 5470,
+   "published_url": "https://www.wattpad.com/1677289384",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-05",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الخامس: الرجل الواقف في «كان»",
+   "title_en": "Sanat al-Hibr - chapter 5: The Man Standing in Was",
+   "sha256": "f994961861819d8af0e0de5668a6ab607aabd211855720ab0f47a9f52cc318a3",
+   "bytes": 5606,
+   "published_url": "https://www.wattpad.com/1677573367",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-06",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل السادس: الخط اللي نزل",
+   "title_en": "Sanat al-Hibr - chapter 6: The Line That Came Down",
+   "sha256": "e62859ccfa4916210fcd01c7d40f74ee7909f8c630c7636ae9cce203bd8c40d4",
+   "bytes": 5033,
+   "published_url": "https://www.wattpad.com/1677621272",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-07",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل السابع: حجر البير",
+   "title_en": "Sanat al-Hibr - chapter 7: The Stone of the Well",
+   "sha256": "64ec909a7c9a8a46ba4f83042bd840b1d84da8f5524b46b6a505507d4e01a9cd",
+   "bytes": 6007,
+   "published_url": "https://www.wattpad.com/1677621428",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
   }
  ],
  "sealed": [
