@@ -3,10 +3,10 @@
  "owner_en": "Gamal Ayman",
  "orcid": "0009-0009-6853-7174",
  "copyright_notice": "© جمال أيمن",
- "generated_at": "2026-12-10T12:40:34+02:00",
- "ledger_generated_at": "2026-12-10T12:40:34+02:00",
+ "generated_at": "2026-12-10T12:43:16+02:00",
+ "ledger_generated_at": "2026-12-10T12:43:16+02:00",
  "counts": {
-  "published": 27,
+  "published": 28,
   "sealed": 29,
   "by_identifier": 13
  },
@@ -306,6 +306,17 @@
    "bytes": 7821,
    "published_url": "https://www.wattpad.com/1677647376",
    "recorded_at": "2026-12-10T12:40:34+02:00"
+  },
+  {
+   "id": "chapter-hibr-12",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الثاني عشر: يا نجم",
+   "title_en": "Sanat al-Hibr - chapter 12: Ya Najm",
+   "sha256": "0e6083eec50f079c064eb79110dcd7a85aa820f7ca7d3ad658a303b7c06f33f7",
+   "bytes": 6450,
+   "published_url": "https://www.wattpad.com/1677647781",
+   "recorded_at": "2026-12-10T12:43:16+02:00"
   }
  ],
  "sealed": [
