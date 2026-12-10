@@ -3,10 +3,10 @@
  "owner_en": "Gamal Ayman",
  "orcid": "0009-0009-6853-7174",
  "copyright_notice": "© جمال أيمن",
- "generated_at": "2026-12-10T09:00:16+02:00",
- "ledger_generated_at": "2026-12-10T09:00:16+02:00",
+ "generated_at": "2026-12-10T12:29:23+02:00",
+ "ledger_generated_at": "2026-12-10T12:29:23+02:00",
  "counts": {
-  "published": 21,
+  "published": 23,
   "sealed": 29,
   "by_identifier": 13
  },
@@ -240,6 +240,28 @@
    "bytes": 6007,
    "published_url": "https://www.wattpad.com/1677621428",
    "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-i2",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — بين الفصلين: صوت أول (٢)",
+   "title_en": "Sanat al-Hibr - interlude: A First Voice (2)",
+   "sha256": "755791e67136ae3051be312be465cb5ae0254a4fadd1abfd72bf76780d235865",
+   "bytes": 1104,
+   "published_url": "https://www.wattpad.com/1677645940",
+   "recorded_at": "2026-12-10T12:29:23+02:00"
+  },
+  {
+   "id": "chapter-hibr-08",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الثامن: اللي محدش يقدر يناديه",
+   "title_en": "Sanat al-Hibr - chapter 8: The One No One Can Call",
+   "sha256": "7e065b33681c7fbc407e6ac3caf8864d2070a021c368a156a62a17fec84f3ddd",
+   "bytes": 5460,
+   "published_url": "https://www.wattpad.com/1677646057",
+   "recorded_at": "2026-12-10T12:29:23+02:00"
   }
  ],
  "sealed": [
