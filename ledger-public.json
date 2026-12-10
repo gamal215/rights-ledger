@@ -3,10 +3,10 @@
  "owner_en": "Gamal Ayman",
  "orcid": "0009-0009-6853-7174",
  "copyright_notice": "© جمال أيمن",
- "generated_at": "2026-12-10T12:37:10+02:00",
- "ledger_generated_at": "2026-12-10T12:37:10+02:00",
+ "generated_at": "2026-12-10T12:40:34+02:00",
+ "ledger_generated_at": "2026-12-10T12:40:34+02:00",
  "counts": {
-  "published": 25,
+  "published": 27,
   "sealed": 29,
   "by_identifier": 13
  },
@@ -284,6 +284,28 @@
    "bytes": 6573,
    "published_url": "https://www.wattpad.com/1677647045",
    "recorded_at": "2026-12-10T12:37:10+02:00"
+  },
+  {
+   "id": "chapter-hibr-i3",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — بين الفصلين: صوت أول (٣)",
+   "title_en": "Sanat al-Hibr - interlude: A First Voice (3)",
+   "sha256": "c03d691e9f479feafdd26ba9a9ae7669a88530379995fb47a8296855436a64c7",
+   "bytes": 1228,
+   "published_url": "https://www.wattpad.com/1677647431",
+   "recorded_at": "2026-12-10T12:40:34+02:00"
+  },
+  {
+   "id": "chapter-hibr-11",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الحادي عشر: اللي محدش صدقه",
+   "title_en": "Sanat al-Hibr - chapter 11: The One Nobody Believed",
+   "sha256": "fbdb56e93b6d64b0651960bb5f357ba2cfdba64fdf65fd2d15e80977ba9c1d90",
+   "bytes": 7821,
+   "published_url": "https://www.wattpad.com/1677647376",
+   "recorded_at": "2026-12-10T12:40:34+02:00"
   }
  ],
  "sealed": [
