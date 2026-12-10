@@ -1,0 +1,655 @@
+{
+ "owner_ar": "جمال أيمن",
+ "owner_en": "Gamal Ayman",
+ "orcid": "0009-0009-6853-7174",
+ "copyright_notice": "© جمال أيمن",
+ "generated_at": "2026-12-10T12:46:46+02:00",
+ "ledger_generated_at": "2026-12-10T12:46:46+02:00",
+ "counts": {
+  "published": 30,
+  "sealed": 29,
+  "by_identifier": 13
+ },
+ "note_ar": "الأعمال المنشورة بكامل بياناتها. الأعمال غير المنشورة مختومة: بصمة وحجم وتاريخ فقط، بلا عنوان ولا وصف ولا مقتطف.",
+ "note_en": "Published works appear in full. Unpublished works are sealed: hash, size and date only, with no title, description or excerpt.",
+ "published": [
+  {
+   "id": "zenodo-24693233",
+   "status": "published",
+   "kind": "zenodo-paper",
+   "title_ar": "العوامل المؤثرة في تعثّر التحصيل القرائي والكتابي لدى تلاميذ المرحلة الابتدائية في مصر: ورقة تحليلية قائمة على الأدبيات برؤية معلّم",
+   "title_en": "Factors behind reading and writing underachievement among Egyptian primary pupils: a literature-based analytical paper from a teacher's view",
+   "sha256": "96b4ea93aa5288d89832e505459ad9cfb769d55e64760ade60853013bc936a7e",
+   "bytes": 158452,
+   "recorded_at": "2026-12-06T16:28:39+02:00",
+   "published_url": "https://zenodo.org/records/24693233"
+  },
+  {
+   "id": "zenodo-24844271",
+   "status": "published",
+   "kind": "zenodo-paper",
+   "title_ar": "تلميذ واحد يقرأ، وتسعة وخمسون ينتظرون: الدور في حصة القراءة، تحليل بنيوي وبديل مسنَد",
+   "title_en": "One pupil reads, fifty-nine wait: turn-taking in the reading lesson, a structural analysis with a grounded alternative",
+   "sha256": "c3e9651aca4b363380c0309883f9870a80b70370d4e53f4a5e67d973190f1332",
+   "bytes": 162317,
+   "recorded_at": "2026-12-06T16:28:39+02:00",
+   "published_url": "https://zenodo.org/records/24844271"
+  },
+  {
+   "id": "wattpad-420833463",
+   "status": "published",
+   "kind": "wattpad-story",
+   "title_ar": "حارس الطابق صفر",
+   "title_en": "Guard of Floor Zero",
+   "sha256": "b68ac070cdee0e6fb5399040fecd7ee67d7bc7de82e10d278febcc925c7e2e4b",
+   "bytes": 19142,
+   "recorded_at": "2026-12-06T16:28:39+02:00",
+   "published_url": "https://www.wattpad.com/story/420833463"
+  },
+  {
+   "id": "worksheet-sample-term1",
+   "status": "published",
+   "kind": "worksheet-pack",
+   "title_ar": "عينة أوراق المعلّم — الترم الأول ٢٠٢٦-٢٠٢٧",
+   "title_en": "Teacher worksheets - Term 1 sample",
+   "sha256": "2d3e8209a8426146dd7a6ca346f0716ab8977a3cfb1a5fb1449fb1e51cd9b730",
+   "bytes": 312087,
+   "recorded_at": "2026-12-06T16:35:16+02:00"
+  },
+  {
+   "id": "devto-bainana-2026-12-06",
+   "status": "published",
+   "kind": "publication",
+   "title_ar": "بيننا: مكالمات ورسايل من غير نت — مقال على DEV Community",
+   "title_en": "Bainana: calls and messages without the internet - article on DEV Community",
+   "sha256": "198a7092d8cffeaec7074b6fc7b6abb6db453c665943f8f3920be5cc1b508172",
+   "bytes": 2764,
+   "recorded_at": "2026-12-06T16:54:44+02:00",
+   "published_url": "https://dev.to/gamal215/bainana-calls-and-messages-without-the-internet-gf4"
+  },
+  {
+   "id": "app-bainana-0.24.0",
+   "status": "published",
+   "kind": "app",
+   "title_ar": "بيننا — تطبيق مكالمات ورسايل من غير نت",
+   "title_en": "Bainana - calls and messages with no internet",
+   "version": "0.24.0",
+   "sha256": "bf2fa1f0daf11d99ffab71c4fcd9fa4f56a5fe3cda9c782f44b8ef87ca762bb2",
+   "bytes": 342140,
+   "recorded_at": "2026-12-07T19:19:30+02:00",
+   "published_url": "https://drive.google.com/file/d/1Ava9W28r707C4EBWhNp1ADukvp3PGjAr/view?usp=sharing"
+  },
+  {
+   "id": "app-sakura-sky-1.0.0-v28",
+   "status": "published",
+   "kind": "app",
+   "title_ar": "سماء الساكورا",
+   "title_en": "Sakura Sky",
+   "version": "1.0.0-v28",
+   "sha256": "9ec2f9612bd54f8c255b01d5febe394b53f4c3f7056fac1f82c9e014a11b651d",
+   "bytes": 5993813,
+   "recorded_at": "2026-12-07T19:19:30+02:00"
+  },
+  {
+   "id": "chapter-ahd-08",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "العهد — الفصل الثامن: اسم في درج",
+   "title_en": "The Oath - chapter 8",
+   "sha256": "d0edda9e35d01bcd88ded2ad37af7de3add4e392a463199d5311800fcdf1828d",
+   "bytes": 12951,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "chapter-names-03",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "حَمَلة الأسماء — الفصل الثالث",
+   "title_en": "Bearers of the Names - chapter 3",
+   "sha256": "009d493e6005fe373313886c015450990c51d8023e3d5aa061bc0d78fb57736c",
+   "bytes": 20328,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "chapter-zero-03",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "حارس الطابق صفر — الفصل الثالث",
+   "title_en": "Guardian of Floor Zero - chapter 3",
+   "sha256": "b68ac070cdee0e6fb5399040fecd7ee67d7bc7de82e10d278febcc925c7e2e4b",
+   "bytes": 19142,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "site-voice-library",
+   "status": "published",
+   "kind": "published-site",
+   "title_ar": "تطبيق الصوت — استوديو الأغنية (النسخة المنشورة)",
+   "title_en": "Voice app - song studio (published site)",
+   "sha256": "a2b67bfd41fce053b03556175f1fc7d68f6159eab1d3bc6b4878c95e88845531",
+   "bytes": 121424,
+   "recorded_at": "2026-12-07T19:29:32+02:00",
+   "published_url": "https://gamal215.github.io/voice-library/"
+  },
+  {
+   "id": "site-arabic-tools",
+   "status": "published",
+   "kind": "published-site",
+   "title_ar": "أدوات عربية — صفحة المكتبات",
+   "title_en": "Arabic tools - libraries page",
+   "sha256": "765832fcda2835eb922e2b0afe2e7d5be423ab30653c887dc7bcf5edc8507795",
+   "bytes": 6999,
+   "recorded_at": "2026-12-07T19:29:32+02:00",
+   "published_url": "https://gamal215.github.io/arabic-tools/"
+  },
+  {
+   "id": "site-ink-range",
+   "status": "published",
+   "kind": "published-site",
+   "title_ar": "ميدان الحبر — لعبة المتصفح",
+   "title_en": "Ink Range - browser game",
+   "sha256": "970ed73140b08d32aebc5636397972653c9afc1696568f41c681a12d668ebf7b",
+   "bytes": 33127,
+   "recorded_at": "2026-12-07T19:29:32+02:00",
+   "published_url": "https://gamal215.github.io/ink-range/"
+  },
+  {
+   "id": "chapter-hibr-01",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الأول: الخطّ",
+   "title_en": "Sanat al-Hibr (The Year of Ink) - chapter 1: The Line",
+   "sha256": "9b2504adc22a87db2b753cd082b8302f14251a101924c6ffea3aaca7f7f36191",
+   "bytes": 6807,
+   "published_url": "https://www.wattpad.com/1677288508",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-02",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الثاني: العصاية",
+   "title_en": "Sanat al-Hibr - chapter 2: The Stick",
+   "sha256": "b2bd523915563cc0c89104115ab3292b901c5d2985a332e7eee56fbb0cf4d599",
+   "bytes": 5770,
+   "published_url": "https://www.wattpad.com/1677288737",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-03",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الثالث: الكلمة اللي طلعت بدري",
+   "title_en": "Sanat al-Hibr - chapter 3: The Word That Left Early",
+   "sha256": "f7e3dc5f7346ff182bbd6ad3ffc261380ed46f650507450db0bde5d77926036f",
+   "bytes": 5363,
+   "published_url": "https://www.wattpad.com/1677288864",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-i1",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — بين الفصلين: صوت أول",
+   "title_en": "Sanat al-Hibr - interlude: A First Voice",
+   "sha256": "d9a790c32902190e1e2da317612e602354a9007c5a06479f86e4676beb491a6e",
+   "bytes": 1043,
+   "published_url": "https://www.wattpad.com/1677289251",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-04",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الرابع: مين كسر؟",
+   "title_en": "Sanat al-Hibr - chapter 4: Who Broke It?",
+   "sha256": "790daae807821cf8c30ae2908e6b69fdcd6f2fb6415a00832a818c0a02c07b4b",
+   "bytes": 5470,
+   "published_url": "https://www.wattpad.com/1677289384",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-05",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الخامس: الرجل الواقف في «كان»",
+   "title_en": "Sanat al-Hibr - chapter 5: The Man Standing in Was",
+   "sha256": "f994961861819d8af0e0de5668a6ab607aabd211855720ab0f47a9f52cc318a3",
+   "bytes": 5606,
+   "published_url": "https://www.wattpad.com/1677573367",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-06",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل السادس: الخط اللي نزل",
+   "title_en": "Sanat al-Hibr - chapter 6: The Line That Came Down",
+   "sha256": "e62859ccfa4916210fcd01c7d40f74ee7909f8c630c7636ae9cce203bd8c40d4",
+   "bytes": 5033,
+   "published_url": "https://www.wattpad.com/1677621272",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-07",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل السابع: حجر البير",
+   "title_en": "Sanat al-Hibr - chapter 7: The Stone of the Well",
+   "sha256": "64ec909a7c9a8a46ba4f83042bd840b1d84da8f5524b46b6a505507d4e01a9cd",
+   "bytes": 6007,
+   "published_url": "https://www.wattpad.com/1677621428",
+   "recorded_at": "2026-12-10T09:00:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-i2",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — بين الفصلين: صوت أول (٢)",
+   "title_en": "Sanat al-Hibr - interlude: A First Voice (2)",
+   "sha256": "755791e67136ae3051be312be465cb5ae0254a4fadd1abfd72bf76780d235865",
+   "bytes": 1104,
+   "published_url": "https://www.wattpad.com/1677645940",
+   "recorded_at": "2026-12-10T12:29:23+02:00"
+  },
+  {
+   "id": "chapter-hibr-08",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الثامن: اللي محدش يقدر يناديه",
+   "title_en": "Sanat al-Hibr - chapter 8: The One No One Can Call",
+   "sha256": "7e065b33681c7fbc407e6ac3caf8864d2070a021c368a156a62a17fec84f3ddd",
+   "bytes": 5460,
+   "published_url": "https://www.wattpad.com/1677646057",
+   "recorded_at": "2026-12-10T12:29:23+02:00"
+  },
+  {
+   "id": "chapter-hibr-09",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل التاسع: البلد اللي كلهم «هو»",
+   "title_en": "Sanat al-Hibr - chapter 9: The Country Where Everyone Is 'He'",
+   "sha256": "abeafd71c874e1eeee143fe6b1617345717f3053933e8b71353c93fb6705e2dc",
+   "bytes": 8263,
+   "published_url": "https://www.wattpad.com/1677646647",
+   "recorded_at": "2026-12-10T12:34:01+02:00"
+  },
+  {
+   "id": "chapter-hibr-10",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل العاشر: لكن",
+   "title_en": "Sanat al-Hibr - chapter 10: But",
+   "sha256": "8d36bc4bc41e262756c343a3dc9e02a7ce5a80b23d0b2388f6170249e3bd94fd",
+   "bytes": 6573,
+   "published_url": "https://www.wattpad.com/1677647045",
+   "recorded_at": "2026-12-10T12:37:10+02:00"
+  },
+  {
+   "id": "chapter-hibr-i3",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — بين الفصلين: صوت أول (٣)",
+   "title_en": "Sanat al-Hibr - interlude: A First Voice (3)",
+   "sha256": "c03d691e9f479feafdd26ba9a9ae7669a88530379995fb47a8296855436a64c7",
+   "bytes": 1228,
+   "published_url": "https://www.wattpad.com/1677647431",
+   "recorded_at": "2026-12-10T12:40:34+02:00"
+  },
+  {
+   "id": "chapter-hibr-11",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الحادي عشر: اللي محدش صدقه",
+   "title_en": "Sanat al-Hibr - chapter 11: The One Nobody Believed",
+   "sha256": "fbdb56e93b6d64b0651960bb5f357ba2cfdba64fdf65fd2d15e80977ba9c1d90",
+   "bytes": 7821,
+   "published_url": "https://www.wattpad.com/1677647376",
+   "recorded_at": "2026-12-10T12:40:34+02:00"
+  },
+  {
+   "id": "chapter-hibr-12",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الثاني عشر: يا نجم",
+   "title_en": "Sanat al-Hibr - chapter 12: Ya Najm",
+   "sha256": "0e6083eec50f079c064eb79110dcd7a85aa820f7ca7d3ad658a303b7c06f33f7",
+   "bytes": 6450,
+   "published_url": "https://www.wattpad.com/1677647781",
+   "recorded_at": "2026-12-10T12:43:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-13",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الثالث عشر: اللي وقف",
+   "title_en": "Sanat al-Hibr - chapter 13: The One Who Stopped",
+   "sha256": "ce75e19ff549bd64f2ce5c92c4ace82bfe3011197ca3d43ec01a16e32aecdb99",
+   "bytes": 7254,
+   "published_url": "https://www.wattpad.com/1677648159",
+   "recorded_at": "2026-12-10T12:46:46+02:00"
+  },
+  {
+   "id": "chapter-hibr-i4",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — بين الفصلين: صوت أول (٤)",
+   "title_en": "Sanat al-Hibr - interlude: A First Voice (4)",
+   "sha256": "324a1af6fb2490c6f8f919a9030100f0bf022bcc0c5ea9c5b18eb6be23a42826",
+   "bytes": 1143,
+   "published_url": "https://www.wattpad.com/1677648228",
+   "recorded_at": "2026-12-10T12:46:46+02:00"
+  }
+ ],
+ "sealed": [
+  {
+   "id": "sealed-10",
+   "status": "sealed",
+   "sha256": "7da99322c702ea68d9073e70d2c380d1e7a1e7f7e14e719a039a61de3121c234",
+   "bytes": 488833,
+   "recorded_at": "2026-12-06T16:39:38+02:00"
+  },
+  {
+   "id": "sealed-11",
+   "status": "sealed",
+   "sha256": "870ad91ebe7c5567633e193a5cf3909363837899aab8a73673d5b64a690308b7",
+   "bytes": 552006,
+   "recorded_at": "2026-12-06T16:39:38+02:00"
+  },
+  {
+   "id": "sealed-12",
+   "status": "sealed",
+   "sha256": "af859541407c73525e83b0bb8deea4920a74724399bf89bff52c0008895cdec8",
+   "bytes": 486351,
+   "recorded_at": "2026-12-06T16:39:38+02:00"
+  },
+  {
+   "id": "sealed-13",
+   "status": "sealed",
+   "sha256": "0f0930d1b90e46bb3d6a5ef7fb7ca42e98535c5bbca3af765ecb6494ca7f0ac1",
+   "bytes": 183611,
+   "recorded_at": "2026-12-06T16:39:38+02:00"
+  },
+  {
+   "id": "sealed-14",
+   "status": "sealed",
+   "sha256": "de2eb5bbd707afdbef3eb63c71278366476ac897869ba81afb075f142577d0e5",
+   "bytes": 311112,
+   "recorded_at": "2026-12-07T19:19:30+02:00"
+  },
+  {
+   "id": "sealed-15",
+   "status": "sealed",
+   "sha256": "2c65b62f3582552138dee7cd745c95e95507d95c621f2e0bc6e7aca5194e2764",
+   "bytes": 1586072,
+   "recorded_at": "2026-12-07T19:19:30+02:00"
+  },
+  {
+   "id": "sealed-16",
+   "status": "sealed",
+   "sha256": "d1a150921ad3e0ffaeca8e624d1b2fa0ff7f0caa7226f1b43e6351bfd633eaef",
+   "bytes": 1586072,
+   "recorded_at": "2026-12-07T19:19:30+02:00"
+  },
+  {
+   "id": "sealed-17",
+   "status": "sealed",
+   "sha256": "c8308062840a302bae726dbd82c52ddcdde1351f7034d332eb181e48801ec03c",
+   "bytes": 5993813,
+   "recorded_at": "2026-12-07T19:19:30+02:00"
+  },
+  {
+   "id": "sealed-18",
+   "status": "sealed",
+   "sha256": "bbe55f8bdf6c17c17c44473371a01737fff7c23966230fe1460aa02ac24ba145",
+   "bytes": 3512659,
+   "recorded_at": "2026-12-07T19:19:30+02:00"
+  },
+  {
+   "id": "sealed-19",
+   "status": "sealed",
+   "sha256": "7d7f2b576aeb8ed718f29468789fd013257bd6864927d183ab9e9178b2d15e34",
+   "bytes": 61165,
+   "recorded_at": "2026-12-07T19:19:30+02:00"
+  },
+  {
+   "id": "sealed-20",
+   "status": "sealed",
+   "sha256": "ed3aec193309359d242819e72a4d578201d220cf6186fb85ef1b4823a4065812",
+   "bytes": 8393271,
+   "recorded_at": "2026-12-07T19:19:30+02:00"
+  },
+  {
+   "id": "sealed-21",
+   "status": "sealed",
+   "sha256": "820979abc0ccd0994b29d52a2ac1a744cd9c6bc04206fc1323b452a3a72701e2",
+   "bytes": 105580,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-22",
+   "status": "sealed",
+   "sha256": "63ab30ae9b5cb9fcbe6d2e80ee9a7aaa2f0f5c94981453651169901914d16da3",
+   "bytes": 19849,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-23",
+   "status": "sealed",
+   "sha256": "70c5bb5b49bffd80435cb6d933fc57c75b8081bfcce999b40075336aebfaef0e",
+   "bytes": 68756,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-24",
+   "status": "sealed",
+   "sha256": "04f52d7d66d7af57452aef9f68312f52420e3d9118727202da65b93cdf4cbe74",
+   "bytes": 30227,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-25",
+   "status": "sealed",
+   "sha256": "59bab77dfb5f9dc095806dfda27fc5b6e28e63b65dc0dd784fd6cbd21c0d65b9",
+   "bytes": 68810,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-26",
+   "status": "sealed",
+   "sha256": "81e8dae15c07b696ea575fdc3bbfadd03087ade2ee3a6dd79e071528892ba243",
+   "bytes": 2103280,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-27",
+   "status": "sealed",
+   "sha256": "cae0c337d351215ed661496115df068149adf74b06faaa234ba984732eb14506",
+   "bytes": 763343,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-28",
+   "status": "sealed",
+   "sha256": "c526d302b253927d441b9b0a00ce706fc6530895da929cae49132ae62eb5257c",
+   "bytes": 962918,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-29",
+   "status": "sealed",
+   "sha256": "5fc92ac07bdc943bba39cf61bae6810cd8f9393f4c28d15533edb440e0b0494e",
+   "bytes": 1003147,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-30",
+   "status": "sealed",
+   "sha256": "fe39e005b427dceaf4b4929b9de4c77ce21919e5b0e7721e7b811d7ef238ba62",
+   "bytes": 803571,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-31",
+   "status": "sealed",
+   "sha256": "a21b44660e865e8491b609b557d2033948ad770898ac553e5efe8ec6423aa584",
+   "bytes": 1003669,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-32",
+   "status": "sealed",
+   "sha256": "65c6bf1d6a0eb0ab6df998e23a5dfa0902d6c787b623bdfa1cdfb36f1c65386e",
+   "bytes": 1043375,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-33",
+   "status": "sealed",
+   "sha256": "83a2bd8b07128244892f083d7f95f58035d2560592d651e7eeaf5c22b8cef59b",
+   "bytes": 1603000,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-34",
+   "status": "sealed",
+   "sha256": "240b070981ad1e5aabb48ded542c7bd80ebf82bfd059a369dd526a8035d0bc8f",
+   "bytes": 2242478,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-35",
+   "status": "sealed",
+   "sha256": "b9704ec65e8f97dfc2493a4bc8681591fbcdff81a2d51d585a1d9228dd0eedfd",
+   "bytes": 880652,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-36",
+   "status": "sealed",
+   "sha256": "ea704e1e82af75ad9ce1508dfb2721403278831e1226ae2c514caebaff915b7e",
+   "bytes": 2662399,
+   "recorded_at": "2026-12-07T19:26:09+02:00"
+  },
+  {
+   "id": "sealed-37",
+   "status": "sealed",
+   "sha256": "0875bf7559c7a69cf1e7e5a9781d4d5eb899f5dec57461c8a9e23bfbaa619f64",
+   "bytes": 14812787,
+   "recorded_at": "2026-12-07T19:28:48+02:00"
+  },
+  {
+   "id": "sealed-38",
+   "status": "sealed",
+   "sha256": "ba98da34575746c329e2de42f061c1a039ee4df4601d7eaa97978c8489de6e6e",
+   "bytes": 39004751,
+   "recorded_at": "2026-12-07T19:28:48+02:00"
+  }
+ ],
+ "by_identifier": [
+  {
+   "id": "zenodo-24727324",
+   "kind": "zenodo-paper",
+   "title_ar": "«عروض»: ماسح عروضي مفتوح المصدر للشعر العربي: وصف المنهج وقياس صادق لدقته",
+   "title_en": "Arud: an open-source Arabic prosody scanner - method description and honest accuracy measurement",
+   "published_url": "https://zenodo.org/records/24727324",
+   "recorded_at": "2026-12-06T16:28:39+02:00"
+  },
+  {
+   "id": "wattpad-420912206",
+   "kind": "wattpad-story",
+   "title_ar": "دفتر الغياب",
+   "title_en": "The Absence Notebook",
+   "published_url": "https://www.wattpad.com/story/420912206",
+   "recorded_at": "2026-12-06T16:28:39+02:00"
+  },
+  {
+   "id": "wattpad-420820744",
+   "kind": "wattpad-story",
+   "title_ar": "القرية التي اتفقت على كذبة",
+   "title_en": "The Village That Agreed on a Lie",
+   "published_url": "https://www.wattpad.com/story/420820744",
+   "recorded_at": "2026-12-06T16:28:39+02:00"
+  },
+  {
+   "id": "wattpad-part-1676565596",
+   "kind": "wattpad-chapter",
+   "title_ar": "العهد — الفصل الثامن: اسم في درج",
+   "title_en": "The Oath - Chapter 8",
+   "published_url": "https://www.wattpad.com/1676565596",
+   "recorded_at": "2026-12-06T16:28:39+02:00"
+  },
+  {
+   "id": "wattpad-part-1676566021",
+   "kind": "wattpad-chapter",
+   "title_ar": "حَمَلة الأسماء — الفصل الثالث",
+   "title_en": "Bearers of the Names - Chapter 3",
+   "published_url": "https://www.wattpad.com/1676566021",
+   "recorded_at": "2026-12-06T16:28:39+02:00"
+  },
+  {
+   "id": "wattpad-part-1676566403",
+   "kind": "wattpad-chapter",
+   "title_ar": "حارس الطابق صفر — الفصل الثالث",
+   "title_en": "Guard of Floor Zero - Chapter 3",
+   "published_url": "https://www.wattpad.com/1676566403",
+   "recorded_at": "2026-12-06T16:28:39+02:00"
+  },
+  {
+   "id": "wattpad-part-1676332803",
+   "kind": "wattpad-chapter",
+   "title_ar": "فصل منشور",
+   "title_en": "published chapter",
+   "published_url": "https://www.wattpad.com/1676332803",
+   "recorded_at": "2026-12-06T16:28:39+02:00"
+  },
+  {
+   "id": "wattpad-part-1676332912",
+   "kind": "wattpad-chapter",
+   "title_ar": "فصل منشور",
+   "title_en": "published chapter",
+   "published_url": "https://www.wattpad.com/1676332912",
+   "recorded_at": "2026-12-06T16:28:39+02:00"
+  },
+  {
+   "id": "wattpad-part-1676516346",
+   "kind": "wattpad-chapter",
+   "title_ar": "فصل منشور",
+   "title_en": "published chapter",
+   "published_url": "https://www.wattpad.com/1676516346",
+   "recorded_at": "2026-12-06T16:28:39+02:00"
+  },
+  {
+   "id": "zenodo-24880770",
+   "kind": "zenodo-book",
+   "title_ar": "ختم الغسق — رواية",
+   "title_en": "Khatm al-Ghasaq (The Dusk Seal) - novel",
+   "published_url": "https://zenodo.org/records/24880770",
+   "recorded_at": "2026-12-06T16:33:03+02:00"
+  },
+  {
+   "id": "zenodo-24889851",
+   "kind": "zenodo-book",
+   "title_ar": "ختم الغسق — حكايات جانبية",
+   "title_en": "Khatm al-Ghasaq - side stories",
+   "published_url": "https://zenodo.org/records/24889851",
+   "recorded_at": "2026-12-06T16:33:03+02:00"
+  },
+  {
+   "id": "wattpad-420937524",
+   "kind": "wattpad-story",
+   "title_ar": "ختم الغسق",
+   "title_en": "Khatm al-Ghasaq (The Dusk Seal)",
+   "published_url": "https://www.wattpad.com/story/420937524",
+   "recorded_at": "2026-12-06T16:33:03+02:00"
+  },
+  {
+   "id": "app-voice-library",
+   "kind": "app",
+   "title_ar": "تطبيق الصوت — استوديو الأغنية",
+   "title_en": "Voice app - song studio (web)",
+   "published_url": "https://gamal215.github.io/voice-library/",
+   "recorded_at": "2026-12-07T19:19:30+02:00"
+  }
+ ]
+}
