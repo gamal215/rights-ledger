@@ -3,10 +3,10 @@
  "owner_en": "Gamal Ayman",
  "orcid": "0009-0009-6853-7174",
  "copyright_notice": "© جمال أيمن",
- "generated_at": "2026-12-10T12:43:16+02:00",
- "ledger_generated_at": "2026-12-10T12:43:16+02:00",
+ "generated_at": "2026-12-10T12:46:46+02:00",
+ "ledger_generated_at": "2026-12-10T12:46:46+02:00",
  "counts": {
-  "published": 28,
+  "published": 30,
   "sealed": 29,
   "by_identifier": 13
  },
@@ -317,6 +317,28 @@
    "bytes": 6450,
    "published_url": "https://www.wattpad.com/1677647781",
    "recorded_at": "2026-12-10T12:43:16+02:00"
+  },
+  {
+   "id": "chapter-hibr-13",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل الثالث عشر: اللي وقف",
+   "title_en": "Sanat al-Hibr - chapter 13: The One Who Stopped",
+   "sha256": "ce75e19ff549bd64f2ce5c92c4ace82bfe3011197ca3d43ec01a16e32aecdb99",
+   "bytes": 7254,
+   "published_url": "https://www.wattpad.com/1677648159",
+   "recorded_at": "2026-12-10T12:46:46+02:00"
+  },
+  {
+   "id": "chapter-hibr-i4",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — بين الفصلين: صوت أول (٤)",
+   "title_en": "Sanat al-Hibr - interlude: A First Voice (4)",
+   "sha256": "324a1af6fb2490c6f8f919a9030100f0bf022bcc0c5ea9c5b18eb6be23a42826",
+   "bytes": 1143,
+   "published_url": "https://www.wattpad.com/1677648228",
+   "recorded_at": "2026-12-10T12:46:46+02:00"
   }
  ],
  "sealed": [
