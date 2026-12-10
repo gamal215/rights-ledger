@@ -3,10 +3,10 @@
  "owner_en": "Gamal Ayman",
  "orcid": "0009-0009-6853-7174",
  "copyright_notice": "© جمال أيمن",
- "generated_at": "2026-12-10T12:34:01+02:00",
- "ledger_generated_at": "2026-12-10T12:34:01+02:00",
+ "generated_at": "2026-12-10T12:37:10+02:00",
+ "ledger_generated_at": "2026-12-10T12:37:10+02:00",
  "counts": {
-  "published": 24,
+  "published": 25,
   "sealed": 29,
   "by_identifier": 13
  },
@@ -273,6 +273,17 @@
    "bytes": 8263,
    "published_url": "https://www.wattpad.com/1677646647",
    "recorded_at": "2026-12-10T12:34:01+02:00"
+  },
+  {
+   "id": "chapter-hibr-10",
+   "status": "published",
+   "kind": "chapter-text",
+   "title_ar": "سنة الحبر — الفصل العاشر: لكن",
+   "title_en": "Sanat al-Hibr - chapter 10: But",
+   "sha256": "8d36bc4bc41e262756c343a3dc9e02a7ce5a80b23d0b2388f6170249e3bd94fd",
+   "bytes": 6573,
+   "published_url": "https://www.wattpad.com/1677647045",
+   "recorded_at": "2026-12-10T12:37:10+02:00"
   }
  ],
  "sealed": [
