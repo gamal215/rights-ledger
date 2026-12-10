@@ -2,9 +2,9 @@
 
 **جمال أيمن — Gamal Ayman** · ORCID 0009-0009-6853-7174
 
-**آخر تحديث / Updated:** 2026-12-07T19:35:03+02:00
+**آخر تحديث / Updated:** 2026-12-10T09:00:16+02:00
 
-**13** عمل منشور · **29** عمل مختوم — 13 published · 29 sealed
+**21** عمل منشور · **29** عمل مختوم — 21 published · 29 sealed
 
 ## الأعمال المنشورة — Published works
 
@@ -23,6 +23,14 @@
 | تطبيق الصوت — استوديو الأغنية (النسخة المنشورة) | Voice app - song studio (published site) | `a2b67bfd41fce053b03556175f1fc7d68f6159eab1d3bc6b4878c95e88845531` | 121424 | 2026-12-07 | https://gamal215.github.io/voice-library/ |
 | أدوات عربية — صفحة المكتبات | Arabic tools - libraries page | `765832fcda2835eb922e2b0afe2e7d5be423ab30653c887dc7bcf5edc8507795` | 6999 | 2026-12-07 | https://gamal215.github.io/arabic-tools/ |
 | ميدان الحبر — لعبة المتصفح | Ink Range - browser game | `970ed73140b08d32aebc5636397972653c9afc1696568f41c681a12d668ebf7b` | 33127 | 2026-12-07 | https://gamal215.github.io/ink-range/ |
+| سنة الحبر — الفصل الأول: الخطّ | Sanat al-Hibr (The Year of Ink) - chapter 1: The Line | `9b2504adc22a87db2b753cd082b8302f14251a101924c6ffea3aaca7f7f36191` | 6807 | 2026-12-10 | https://www.wattpad.com/1677288508 |
+| سنة الحبر — الفصل الثاني: العصاية | Sanat al-Hibr - chapter 2: The Stick | `b2bd523915563cc0c89104115ab3292b901c5d2985a332e7eee56fbb0cf4d599` | 5770 | 2026-12-10 | https://www.wattpad.com/1677288737 |
+| سنة الحبر — الفصل الثالث: الكلمة اللي طلعت بدري | Sanat al-Hibr - chapter 3: The Word That Left Early | `f7e3dc5f7346ff182bbd6ad3ffc261380ed46f650507450db0bde5d77926036f` | 5363 | 2026-12-10 | https://www.wattpad.com/1677288864 |
+| سنة الحبر — بين الفصلين: صوت أول | Sanat al-Hibr - interlude: A First Voice | `d9a790c32902190e1e2da317612e602354a9007c5a06479f86e4676beb491a6e` | 1043 | 2026-12-10 | https://www.wattpad.com/1677289251 |
+| سنة الحبر — الفصل الرابع: مين كسر؟ | Sanat al-Hibr - chapter 4: Who Broke It? | `790daae807821cf8c30ae2908e6b69fdcd6f2fb6415a00832a818c0a02c07b4b` | 5470 | 2026-12-10 | https://www.wattpad.com/1677289384 |
+| سنة الحبر — الفصل الخامس: الرجل الواقف في «كان» | Sanat al-Hibr - chapter 5: The Man Standing in Was | `f994961861819d8af0e0de5668a6ab607aabd211855720ab0f47a9f52cc318a3` | 5606 | 2026-12-10 | https://www.wattpad.com/1677573367 |
+| سنة الحبر — الفصل السادس: الخط اللي نزل | Sanat al-Hibr - chapter 6: The Line That Came Down | `e62859ccfa4916210fcd01c7d40f74ee7909f8c630c7636ae9cce203bd8c40d4` | 5033 | 2026-12-10 | https://www.wattpad.com/1677621272 |
+| سنة الحبر — الفصل السابع: حجر البير | Sanat al-Hibr - chapter 7: The Stone of the Well | `64ec909a7c9a8a46ba4f83042bd840b1d84da8f5524b46b6a505507d4e01a9cd` | 6007 | 2026-12-10 | https://www.wattpad.com/1677621428 |
 
 ## الأعمال المختومة — Sealed works
 
