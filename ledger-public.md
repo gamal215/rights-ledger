@@ -2,9 +2,9 @@
 
 **جمال أيمن — Gamal Ayman** · ORCID 0009-0009-6853-7174
 
-**آخر تحديث / Updated:** 2026-12-10T12:43:16+02:00
+**آخر تحديث / Updated:** 2026-12-10T12:46:46+02:00
 
-**28** عمل منشور · **29** عمل مختوم — 28 published · 29 sealed
+**30** عمل منشور · **29** عمل مختوم — 30 published · 29 sealed
 
 ## الأعمال المنشورة — Published works
 
@@ -36,6 +36,8 @@
 | سنة الحبر — الفصل العاشر: لكن | Sanat al-Hibr - chapter 10: But | `8d36bc4bc41e262756c343a3dc9e02a7ce5a80b23d0b2388f6170249e3bd94fd` | 6573 | 2026-12-10 | https://www.wattpad.com/1677647045 |
 | سنة الحبر — بين الفصلين: صوت أول (٣) | Sanat al-Hibr - interlude: A First Voice (3) | `c03d691e9f479feafdd26ba9a9ae7669a88530379995fb47a8296855436a64c7` | 1228 | 2026-12-10 | https://www.wattpad.com/1677647431 |
 | سنة الحبر — الفصل الثاني عشر: يا نجم | Sanat al-Hibr - chapter 12: Ya Najm | `0e6083eec50f079c064eb79110dcd7a85aa820f7ca7d3ad658a303b7c06f33f7` | 6450 | 2026-12-10 | https://www.wattpad.com/1677647781 |
+| سنة الحبر — الفصل الثالث عشر: اللي وقف | Sanat al-Hibr - chapter 13: The One Who Stopped | `ce75e19ff549bd64f2ce5c92c4ace82bfe3011197ca3d43ec01a16e32aecdb99` | 7254 | 2026-12-10 | https://www.wattpad.com/1677648159 |
+| سنة الحبر — بين الفصلين: صوت أول (٤) | Sanat al-Hibr - interlude: A First Voice (4) | `324a1af6fb2490c6f8f919a9030100f0bf022bcc0c5ea9c5b18eb6be23a42826` | 1143 | 2026-12-10 | https://www.wattpad.com/1677648228 |
 | سنة الحبر — الفصل الحادي عشر: اللي محدش صدقه | Sanat al-Hibr - chapter 11: The One Nobody Believed | `fbdb56e93b6d64b0651960bb5f357ba2cfdba64fdf65fd2d15e80977ba9c1d90` | 7821 | 2026-12-10 | https://www.wattpad.com/1677647376 |
 | سنة الحبر — الفصل الثامن: اللي محدش يقدر يناديه | Sanat al-Hibr - chapter 8: The One No One Can Call | `7e065b33681c7fbc407e6ac3caf8864d2070a021c368a156a62a17fec84f3ddd` | 5460 | 2026-12-10 | https://www.wattpad.com/1677646057 |
 
